@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "D:\\Knowledge\\Design Pattern\\Singleton-Design-Pattern\\Singleton-Design-Pattern\\Singleton-Design-Pattern\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{CC1424D2-1841-E1F4-7AC7-EC51A62F4D34}|Singleton-Design-Pattern\\Singleton-Design-Pattern.csproj|d:\\knowledge\\design pattern\\singleton-design-pattern\\singleton-design-pattern\\singleton-design-pattern\\singleton-design-pattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC1424D2-1841-E1F4-7AC7-EC51A62F4D34}|Singleton-Design-Pattern\\Singleton-Design-Pattern.csproj|solutionrelative:singleton-design-pattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CC1424D2-1841-E1F4-7AC7-EC51A62F4D34}|Singleton-Design-Pattern\\Singleton-Design-Pattern.csproj|d:\\knowledge\\design pattern\\singleton-design-pattern\\singleton-design-pattern\\singleton-design-pattern\\singleton-design-pattern\\singletondesignpattern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC1424D2-1841-E1F4-7AC7-EC51A62F4D34}|Singleton-Design-Pattern\\Singleton-Design-Pattern.csproj|solutionrelative:singleton-design-pattern\\singletondesignpattern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{CC1424D2-1841-E1F4-7AC7-EC51A62F4D34}|Singleton-Design-Pattern\\Singleton-Design-Pattern.csproj|d:\\knowledge\\design pattern\\singleton-design-pattern\\singleton-design-pattern\\singleton-design-pattern\\singleton-design-pattern\\singletondesignpatternthreadsafelazy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CC1424D2-1841-E1F4-7AC7-EC51A62F4D34}|Singleton-Design-Pattern\\Singleton-Design-Pattern.csproj|solutionrelative:singleton-design-pattern\\singletondesignpatternthreadsafelazy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CC1424D2-1841-E1F4-7AC7-EC51A62F4D34}|Singleton-Design-Pattern\\Singleton-Design-Pattern.csproj|d:\\knowledge\\design pattern\\singleton-design-pattern\\singleton-design-pattern\\singleton-design-pattern\\singleton-design-pattern\\singletondesignpattern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC1424D2-1841-E1F4-7AC7-EC51A62F4D34}|Singleton-Design-Pattern\\Singleton-Design-Pattern.csproj|solutionrelative:singleton-design-pattern\\singletondesignpattern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CC1424D2-1841-E1F4-7AC7-EC51A62F4D34}|Singleton-Design-Pattern\\Singleton-Design-Pattern.csproj|d:\\knowledge\\design pattern\\singleton-design-pattern\\singleton-design-pattern\\singleton-design-pattern\\singleton-design-pattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC1424D2-1841-E1F4-7AC7-EC51A62F4D34}|Singleton-Design-Pattern\\Singleton-Design-Pattern.csproj|solutionrelative:singleton-design-pattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{CC1424D2-1841-E1F4-7AC7-EC51A62F4D34}|Singleton-Design-Pattern\\Singleton-Design-Pattern.csproj|d:\\knowledge\\design pattern\\singleton-design-pattern\\singleton-design-pattern\\singleton-design-pattern\\singleton-design-pattern\\nonsingletondesignpattern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -26,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
@@ -34,9 +34,9 @@
               "Title": "SingletonDesignPatternThreadSafeLazy.cs",
               "DocumentMoniker": "D:\\Knowledge\\Design Pattern\\Singleton-Design-Pattern\\Singleton-Design-Pattern\\Singleton-Design-Pattern\\Singleton-Design-Pattern\\SingletonDesignPatternThreadSafeLazy.cs",
               "RelativeDocumentMoniker": "Singleton-Design-Pattern\\SingletonDesignPatternThreadSafeLazy.cs",
-              "ToolTip": "D:\\Knowledge\\Design Pattern\\Singleton-Design-Pattern\\Singleton-Design-Pattern\\Singleton-Design-Pattern\\Singleton-Design-Pattern\\SingletonDesignPatternThreadSafeLazy.cs*",
-              "RelativeToolTip": "Singleton-Design-Pattern\\SingletonDesignPatternThreadSafeLazy.cs*",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAcAAAA8AAAAAAAAAA==",
+              "ToolTip": "D:\\Knowledge\\Design Pattern\\Singleton-Design-Pattern\\Singleton-Design-Pattern\\Singleton-Design-Pattern\\Singleton-Design-Pattern\\SingletonDesignPatternThreadSafeLazy.cs",
+              "RelativeToolTip": "Singleton-Design-Pattern\\SingletonDesignPatternThreadSafeLazy.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-23T04:33:16.577Z",
               "EditorCaption": "",
@@ -44,13 +44,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "SingletonDesignPattern.cs",
               "DocumentMoniker": "D:\\Knowledge\\Design Pattern\\Singleton-Design-Pattern\\Singleton-Design-Pattern\\Singleton-Design-Pattern\\Singleton-Design-Pattern\\SingletonDesignPattern.cs",
               "RelativeDocumentMoniker": "Singleton-Design-Pattern\\SingletonDesignPattern.cs",
               "ToolTip": "D:\\Knowledge\\Design Pattern\\Singleton-Design-Pattern\\Singleton-Design-Pattern\\Singleton-Design-Pattern\\Singleton-Design-Pattern\\SingletonDesignPattern.cs",
               "RelativeToolTip": "Singleton-Design-Pattern\\SingletonDesignPattern.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAowDAAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwCwAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-22T17:15:47.666Z",
               "EditorCaption": "",
@@ -71,13 +71,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Knowledge\\Design Pattern\\Singleton-Design-Pattern\\Singleton-Design-Pattern\\Singleton-Design-Pattern\\Singleton-Design-Pattern\\Program.cs",
               "RelativeDocumentMoniker": "Singleton-Design-Pattern\\Program.cs",
               "ToolTip": "D:\\Knowledge\\Design Pattern\\Singleton-Design-Pattern\\Singleton-Design-Pattern\\Singleton-Design-Pattern\\Singleton-Design-Pattern\\Program.cs",
               "RelativeToolTip": "Singleton-Design-Pattern\\Program.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAcwCEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACYAAAAAAAAAAAA4wDoAAABYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-22T17:13:22.263Z",
               "EditorCaption": "",

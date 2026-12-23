@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Singleton-Design-Pattern")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+245f1d9c5fe92237c59213888d2f6b167449cffa")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0b80e51bd82b17d9b1fdba3f8ad78ae3be4dffe8")]
 [assembly: System.Reflection.AssemblyProductAttribute("Singleton-Design-Pattern")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Singleton-Design-Pattern")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

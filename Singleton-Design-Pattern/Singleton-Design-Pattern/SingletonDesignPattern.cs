@@ -25,22 +25,24 @@ namespace Singleton_Design_Pattern
             Console.WriteLine("Singleton instance created. Instance count: " + counter);
         }
         // Public static method to use to return the only one instance of the Singleton class
-        public static SingletonDesignPattern GetInstance()
+        public static SingletonDesignPattern GetInstance
         {
-            // lock is very expensive operation and it will slow down the performance of the application if we use lock every time when we call the GetInstance() method.
-            if (instance == null)
-            {
-                // Double check locking to ensure that only one instance of the Singleton class is created even when multiple threads are trying to access the Singleton class at the same time.
-                lock (padlock)
+            get
+            {  // lock is very expensive operation and it will slow down the performance of the application if we use lock every time when we call the GetInstance() method.
+                if (instance == null)
                 {
-                    // Check again if the instance is null then create the instance of the Singleton class.
-                    if (instance == null)
+                    // Double check locking to ensure that only one instance of the Singleton class is created even when multiple threads are trying to access the Singleton class at the same time.
+                    lock (padlock)
                     {
-                        instance = new SingletonDesignPattern();
+                        // Check again if the instance is null then create the instance of the Singleton class.
+                        if (instance == null)
+                        {
+                            instance = new SingletonDesignPattern();
+                        }
                     }
                 }
+                return instance;
             }
-            return instance;
         }
         // Method called via singleton instance to display message
         public void DisplayMessage(string objectName)

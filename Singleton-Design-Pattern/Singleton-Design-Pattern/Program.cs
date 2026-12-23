@@ -38,25 +38,25 @@ class Program
 
     private static void Obj2()
     {
-        SingletonDesignPattern obj2 = SingletonDesignPattern.GetInstance();
+        SingletonDesignPattern obj2 = SingletonDesignPattern.GetInstance;
         obj2.DisplayMessage("Obj 2");
     }
 
     private static void Obj1()
     {
-        SingletonDesignPattern obj1 = SingletonDesignPattern.GetInstance();
+        SingletonDesignPattern obj1 = SingletonDesignPattern.GetInstance;
         obj1.DisplayMessage("Obj 1");
     }
 
     private static void Obj2(string objectName)
     {
-        SingletonDesignPatternThreadSafeLazy obj2 = SingletonDesignPatternThreadSafeLazy.GetInstance();
+        SingletonDesignPatternThreadSafeLazy obj2 = SingletonDesignPatternThreadSafeLazy.GetInstance;
         obj2.DisplayMessage("Obj 2 "+ objectName);
     }
 
     private static void Obj1(string objectName)
     {
-        SingletonDesignPatternThreadSafeLazy obj1 = SingletonDesignPatternThreadSafeLazy.GetInstance();
+        SingletonDesignPatternThreadSafeLazy obj1 = SingletonDesignPatternThreadSafeLazy.GetInstance;
         obj1.DisplayMessage("Obj 1 " + objectName);
     }
 }

@@ -15,10 +15,10 @@ namespace Singleton_Design_Pattern
             counter++;
             Console.WriteLine("Singleton instance created. Instance count: " + counter);
         }
-        public static SingletonDesignPatternThreadSafeLazy GetInstance()
+        public static SingletonDesignPatternThreadSafeLazy GetInstance
         {
             // The Value property of the Lazy<T> instance is used to get the singleton instance. The first time the Value property is accessed, the singleton instance is created. Subsequent accesses to the Value property return the same instance.
-            return instance.Value;
+            get { return instance.Value; }
         }
         public void DisplayMessage(string objectName)
         {
