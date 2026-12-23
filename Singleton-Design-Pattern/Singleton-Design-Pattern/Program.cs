@@ -19,13 +19,20 @@ class Program
         //Obj2();
 
         // called parallel to demonstrate that only one instance of the Singleton class is created even when called from multiple threads.
-        Console.WriteLine("\n\n\nSingleton Design Pattern Example! Called parallel");
+        Console.WriteLine("\n\n\nSingleton Design Pattern Example! Called Parallel");
         Parallel.Invoke(
             () => Obj1(),
             () => Obj2()
         );
 
-       
+
+        Console.WriteLine("\n\n\nSingleton Design Pattern Thread Safe Lazy Example! Called Parallel");
+        Parallel.Invoke(
+            () => Obj1("Lazy"),
+            () => Obj2("Lazy")
+        );
+
+
         Console.WriteLine("\n\n\n");
     }
 
@@ -39,5 +46,17 @@ class Program
     {
         SingletonDesignPattern obj1 = SingletonDesignPattern.GetInstance();
         obj1.DisplayMessage("Obj 1");
+    }
+
+    private static void Obj2(string objectName)
+    {
+        SingletonDesignPatternThreadSafeLazy obj2 = SingletonDesignPatternThreadSafeLazy.GetInstance();
+        obj2.DisplayMessage("Obj 2 "+ objectName);
+    }
+
+    private static void Obj1(string objectName)
+    {
+        SingletonDesignPatternThreadSafeLazy obj1 = SingletonDesignPatternThreadSafeLazy.GetInstance();
+        obj1.DisplayMessage("Obj 1 " + objectName);
     }
 }
